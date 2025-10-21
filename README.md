@@ -148,7 +148,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 **Your Name**
 - GitHub: [@DiwaPrasetyo02](https://github.com/DiwaPrasetyo02)
-- Email: your.email@example.com
+- Email: diwapraset02@gmail.com
 
 ## 🙏 Acknowledgments
 
