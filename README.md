@@ -1,14 +1,14 @@
 # 🛡️ PDF Security Converter
 
-[![GitHub stars](https://img.shields.io/github/stars/yourusername/pdf-security-converter?style=social)](https://github.com/yourusername/pdf-security-converter)
-[![GitHub forks](https://img.shields.io/github/forks/yourusername/pdf-security-converter?style=social)](https://github.com/yourusername/pdf-security-converter)
-[![GitHub license](https://img.shields.io/github/license/yourusername/pdf-security-converter)](https://github.com/yourusername/pdf-security-converter/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/DiwaPrasetyo02/pdf-security-converter?style=social)](https://github.com/DiwaPrasetyo02/pdf-security-converter)
+[![GitHub forks](https://img.shields.io/github/forks/DiwaPrasetyo02/pdf-security-converter?style=social)](https://github.com/DiwaPrasetyo02/pdf-security-converter)
+[![GitHub license](https://img.shields.io/github/license/DiwaPrasetyo02/pdf-security-converter)](https://github.com/DiwaPrasetyo02/pdf-security-converter/blob/main/LICENSE)
 
 Web application untuk mengkonversi PDF ke image dan kembali ke PDF untuk melindungi konten dari inspect dan mark. Aplikasi ini menggunakan teknologi client-side untuk memastikan privasi dan keamanan dokumen Anda.
 
 ## 🌟 Demo
 
-[🔗 Live Demo](https://yourusername.github.io/pdf-security-converter/) | [📖 Documentation](https://github.com/yourusername/pdf-security-converter/wiki)
+[🔗 Live Demo](https://DiwaPrasetyo02.github.io/pdf-security-converter/) | [📖 Documentation](https://github.com/DiwaPrasetyo02/pdf-security-converter/wiki)
 
 ## 🚀 Fitur Utama
 
@@ -147,7 +147,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@DiwaPrasetyo02](https://github.com/DiwaPrasetyo02)
 - Email: your.email@example.com
 
 ## 🙏 Acknowledgments
@@ -156,12 +156,6 @@ Distributed under the MIT License. See `LICENSE` for more information.
 - [jsPDF](https://github.com/parallax/jsPDF) - PDF generation library
 - [HTML2Canvas](https://html2canvas.hertzen.com/) - Canvas to image conversion
 
-## 📊 Project Stats
-
-![GitHub repo size](https://img.shields.io/github/repo-size/yourusername/pdf-security-converter)
-![GitHub language count](https://img.shields.io/github/languages/count/yourusername/pdf-security-converter)
-![GitHub top language](https://img.shields.io/github/languages/top/yourusername/pdf-security-converter)
-![GitHub last commit](https://img.shields.io/github/last-commit/yourusername/pdf-security-converter)
 
 ---
 
