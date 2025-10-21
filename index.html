@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF to Image Converter - Secure PDF Protection</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛡️ PDF Security Converter</h1>
+            <p>Konversi PDF ke Image dan kembali ke PDF untuk melindungi konten dari inspect dan mark</p>
+        </header>
+
+        <div class="upload-section">
+            <div class="drop-zone" id="dropZone">
+                <div class="drop-content">
+                    <div class="upload-icon">📄</div>
+                    <h3>Drag & Drop PDF File</h3>
+                    <p>atau klik untuk memilih file</p>
+                    <input type="file" id="fileInput" accept=".pdf" hidden>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="imageFormat">Format Image:</label>
+                <select id="imageFormat">
+                    <option value="png">PNG (Recommended)</option>
+                    <option value="jpeg">JPEG</option>
+                </select>
+            </div>
+            
+            <div class="control-group">
+                <label for="imageQuality">Kualitas Image:</label>
+                <input type="range" id="imageQuality" min="0.1" max="1" step="0.1" value="0.6">
+                <span id="qualityValue">60%</span>
+            </div>
+
+            <div class="control-group">
+                <label for="dpi">DPI (Resolution):</label>
+                <select id="dpi">
+                    <option value="150" selected>150 DPI (Standard - Recommended)</option>
+                    <option value="300">300 DPI (High Quality)</option>
+                    <option value="600">600 DPI (Print Quality)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="process-section" id="processSection" style="display: none;">
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-text" id="progressText">Memproses...</div>
+            </div>
+        </div>
+
+        <div class="results-section" id="resultsSection" style="display: none;">
+            <h3>Hasil Konversi</h3>
+            <div class="download-buttons">
+                <button id="downloadImages" class="btn btn-secondary">Download Images</button>
+                <button id="downloadPdf" class="btn btn-primary">Download Protected PDF</button>
+            </div>
+            <div class="preview-container" id="previewContainer"></div>
+        </div>
+
+        <div class="info-section">
+            <h3>🔒 Fitur Keamanan</h3>
+            <ul>
+                <li>✅ Konten PDF diubah menjadi image, tidak bisa di-copy text</li>
+                <li>✅ Tidak bisa di-inspect element atau di-mark</li>
+                <li>✅ Melindungi hak cipta dan dokumen sensitif</li>
+                <li>✅ Kualitas tinggi dengan resolusi yang dapat disesuaikan</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
